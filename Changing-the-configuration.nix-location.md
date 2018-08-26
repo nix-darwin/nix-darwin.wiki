@@ -2,6 +2,8 @@ By default nix-darwin looks for `~/.nixpkgs/darwin-configuration.nix` but that m
 
 The `environment.darwinConfig` can be used for this instead, however this still requires running darwin-rebuild with extra arguments the first time. If you have a command to bootstrap your dotfiles it can be added there.
 
+> This change environment variables, don't forget to reload or start a new shell.
+
 ```nix
 { config, pkgs, ... }:
 
