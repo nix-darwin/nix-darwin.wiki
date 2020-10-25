@@ -7,7 +7,7 @@ sudo mv /etc/bashrc /etc/bashrc.orig
 sudo mv /etc/zshrc /etc/zshrc.orig
 sudo mv /etc/zprofile /etc/zprofile.orig
 sudo /nix/var/nix/profiles/system/activate
-exit
+exit  # Start a new shell to reload the environment.
 ```
 
 This will activate your last configuration again, after this your system is ready and nix should be fully operation again.
