@@ -4,6 +4,8 @@ Upgrading your machine will reset system files and break existing configuration,
 
 ```bash
 sudo mv /etc/bashrc /etc/bashrc.orig
+sudo mv /etc/zshrc /etc/zshrc.orig
+sudo mv /etc/zprofile /etc/zprofile.orig
 sudo /nix/var/nix/profiles/system/activate
 exit
 ```
