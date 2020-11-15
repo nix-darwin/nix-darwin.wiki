@@ -1,3 +1,5 @@
+# Upgrading Nix
+
 By default darwin systems manages the version of nix in which case it can be declared in configuration.nix.
 This will handle the daemon service as well as the client.
 
@@ -9,6 +11,8 @@ This will handle the daemon service as well as the client.
   # services.nix-daemon.enable = true;
 }
 ```
+
+## Environment inconsistencies
 
 However nix-darwin doesn't touch the existing user profile where nix was installed originally so it's possible for that to take precedence in certain cases.  Other tools might change PATH or a different version of nix might be installed in your user profile.
 If the version of nix doesn't change as expected make sure PATH in your shell matches the value of `environment.systemPath` and check if nix isn't installed in other places that conflict.
@@ -34,7 +38,7 @@ In this case you might need to remove the current nix package or make sure whate
 $ nix-env -e nix
 ```
 
-# Using a profile
+## Using a profile
 
 Alternatively it's also possible to keep using the version of nix that was installed originally,
 however that does mean your system isn't fully declarative anymore.
