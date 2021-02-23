@@ -10,4 +10,4 @@ sudo /nix/var/nix/profiles/system/activate
 exit  # Start a new shell to reload the environment.
 ```
 
-This will activate your last configuration again, after this your system is ready and nix should be fully operation again.
+This will activate your last configuration again, after this your system is ready and nix should be fully operational again.
