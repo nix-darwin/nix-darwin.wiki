@@ -11,10 +11,3 @@ exit  # Start a new shell to reload the environment.
 ```
 
 This will activate your last configuration again, after this your system is ready and nix should be fully operational again.
-
-If you encounter errors during activation like `tput: unknown terminal "xterm-kitty"` try it from a different terminal or use 
-
-```bash
-TERM=xterm-256color sudo /nix/var/nix/profiles/system/activate
-``` 
-instead to mitigate that.
