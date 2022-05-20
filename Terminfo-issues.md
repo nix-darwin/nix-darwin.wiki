@@ -3,9 +3,9 @@ If you encounter errors during activation like `tput: unknown terminal "xterm-ki
 ```bash
 TERM=xterm-256color sudo /nix/var/nix/profiles/system/activate
 ``` 
-instead to mitigate that temporarily.
+to mitigate that temporarily.
 
-A more permanent solution is:
+A more suited and permanent solution is to put the following snippet into your darwin-configuration.nix:
 
 ```nix
   environment.variables = {
