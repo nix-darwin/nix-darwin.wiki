@@ -5,7 +5,7 @@ TERM=xterm-256color sudo /nix/var/nix/profiles/system/activate
 ``` 
 to mitigate that temporarily.
 
-A more suited and permanent solution is to install an more recent [ncurses](https://search.nixos.org/packages?channel=unstable&from=0&size=50&sort=relevance&type=packages&query=ncurses) which ships with an updated terminfo db.
+A more suited and permanent solution is to install a more recent [ncurses](https://search.nixos.org/packages?channel=unstable&from=0&size=50&sort=relevance&type=packages&query=ncurses) which ships with an updated terminfo db.
 
 Another workaround is to put the following snippet into your darwin-configuration.nix:
 
