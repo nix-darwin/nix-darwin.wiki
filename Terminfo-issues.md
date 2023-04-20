@@ -15,4 +15,16 @@ Another workaround is to put the following snippet into your darwin-configuratio
   };
 ```
 
-see https://github.com/nix-community/home-manager/issues/423 for more details.
+## Alacritty
+Alacritty [expects](https://github.com/alacritty/alacritty/blob/v0.12.0/alacritty_terminal/src/tty/mod.rs) TERMINFO to present in one of the following locations:
+- `$HOME/.terminfo`
+- `/etc/terminfo`
+- `/lib/terminfo`
+- `/usr/share/terminfo`
+
+So if your `$TERM` isn't getting set, but `infocmp alacritty` works, then you may need to symlink the terminfo directory to one of the above locations.
+
+For eg. if `$HOME/.local/state/nix/profile/share/terminfo/61/alacritty` exists, then do `ln -s "$HOME/.local/state/nix/profile/share/terminfo" "$HOME/.terminfo"`
+
+## References
+See https://github.com/nix-community/home-manager/issues/423 for more details.
