@@ -22,9 +22,21 @@ Alacritty [expects](https://github.com/alacritty/alacritty/blob/v0.12.0/alacritt
 - `/lib/terminfo`
 - `/usr/share/terminfo`
 
-So if your `$TERM` isn't getting set, but `infocmp alacritty` works, then you may need to symlink the terminfo directory to one of the above locations.
+So you can symlink ncurses to `/etc` for it to get working:
 
-For eg. if `$HOME/.local/state/nix/profile/share/terminfo/61/alacritty` exists, then do `ln -s "$HOME/.local/state/nix/profile/share/terminfo" "$HOME/.terminfo"`
+```nix
+  environment = {
+    etc = {
+      terminfo = {
+        source = "${pkgs.ncurses}/share/terminfo";
+      };
+    };
+
+    systemPackages = [
+      pkgs.ncurses
+    ];
+  };
+```
 
 ## References
 See https://github.com/nix-community/home-manager/issues/423 for more details.
