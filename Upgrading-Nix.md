@@ -3,7 +3,8 @@
 By default darwin systems manages the version of nix in which case it can be declared in configuration.nix.
 This will handle the daemon service as well as the client.
 
-> NOTE make sure `services.nix-daemon.enable` matches the installation mode you used when using an existing configuration.
+> [!NOTE]  
+> make sure `services.nix-daemon.enable` matches the installation mode you used when using an existing configuration.
 
 ```nix
 {
@@ -17,7 +18,7 @@ This will handle the daemon service as well as the client.
 However nix-darwin doesn't touch the existing user profile where nix was installed originally so it's possible for that to take precedence in certain cases.  Other tools might change PATH or a different version of nix might be installed in your user profile.
 If the version of nix doesn't change as expected make sure PATH in your shell matches the value of `environment.systemPath` and check if nix isn't installed in other places that conflict.
 
-```
+```console
 $ darwin-option environment.systemPath
 Value:
 "$HOME/.nix-profile/bin:/run/current-system/sw/bin:/nix/var/nix/profiles/default/bin:/usr/local/bin:/usr/bin:/usr/sbin:/bin:/sbin"
@@ -34,7 +35,7 @@ Running checks against store uri: daemon
 
 In this case you might need to remove the current nix package or make sure whatever changes PATH is disabled.
 
-```
+```console
 $ nix-env -e nix
 ```
 
