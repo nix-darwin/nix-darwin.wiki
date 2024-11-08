@@ -38,15 +38,3 @@ In this case you might need to remove the current nix package or make sure whate
 ```console
 $ nix-env -e nix
 ```
-
-## Using a profile
-
-Alternatively it's also possible to keep using the version of nix that was installed originally,
-however that does mean your system isn't fully declarative anymore.
-This could lead to some inconsistencies so beware.
-
-```nix
-{
-  nix.package = "/nix/var/nix/profiles/default";
-}
-```
