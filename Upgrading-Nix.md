@@ -9,7 +9,6 @@ This will handle the daemon service as well as the client.
 ```nix
 {
   nix.package = pkgs.nixVersions.git;
-  # services.nix-daemon.enable = true;
 }
 ```
 
