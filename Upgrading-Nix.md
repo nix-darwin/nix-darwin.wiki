@@ -1,10 +1,6 @@
 # Upgrading Nix
 
-By default darwin systems manages the version of nix in which case it can be declared in configuration.nix.
-This will handle the daemon service as well as the client.
-
-> [!NOTE]  
-> make sure `services.nix-daemon.enable` matches the installation mode you used when using an existing configuration.
+By default, nix-darwin will use the stable version of Nix from Nixpkgs, however if you'd like to use the latest `master` you can specify the `nix.package` option: 
 
 ```nix
 {
